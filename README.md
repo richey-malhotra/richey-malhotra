@@ -1,4 +1,5 @@
 <a href="https://avenirtechpartners.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 1000px)" srcset="assets/hero-dark-phone.png"><source media="(max-width: 1000px)" srcset="assets/hero-light-phone.png"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img src="assets/hero-light.png" width="846" alt="Richey Malhotra, Founding Partner, Avenir Technology Partners. AI consulting practice, London. Intelligent systems, engineered."></picture></a>
+<a href="https://avenirtechpartners.com"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1000px)" srcset="assets/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/film-wide-still.webp"><source media="(max-width: 1000px)" srcset="assets/film-phone.webp"><img src="assets/film-wide.webp" width="846" alt="Scenes from our film on the story of AI: points finding their groups, a maze being solved, a network learning, a flock with no leader, a sailing boat, a game of Go and letters forming from noise, around the ATP mark. Watch it at avenirtechpartners.com."></picture></a>
 
 ### Our latest AI-powered apps
 
